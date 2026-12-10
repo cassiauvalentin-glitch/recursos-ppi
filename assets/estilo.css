@@ -45,3 +45,5 @@ ul.frases li{margin-bottom:6px}
 #salida{white-space:pre-wrap;background:#fff;border:1px solid var(--borde);border-radius:12px;padding:16px;font-size:16px;min-height:80px}
 .oculto{display:none}
 .ok{color:var(--acento);font-weight:600;margin-left:8px}
+.video{position:relative;padding-top:56.25%;margin:14px 0 6px;border-radius:12px;overflow:hidden;border:1px solid var(--borde);background:#000}
+.video iframe{position:absolute;top:0;left:0;width:100%;height:100%;border:0}
