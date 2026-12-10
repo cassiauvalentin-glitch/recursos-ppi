@@ -1,0 +1,36 @@
+# Recursos PPI (Planifiká)
+
+> Guías gratis en español para docentes y maestras integradoras de Argentina sobre el Proyecto Pedagógico Individual para la Inclusión (PPI, Resolución CFE 311/16): modelos por nivel, informe de cierre, frases formales y un generador gratis del informe de cierre. Sin registro. Cada jurisdicción tiene su propia planilla.
+
+## Páginas
+
+- [Configuraciones de apoyo: tipos y ejemplos para el PPI](https://cassiauvalentin-glitch.github.io/recursos-ppi/configuraciones-de-apoyo-ejemplos/): Los tipos de configuraciones de apoyo del Anexo III de la Resolución CFE 311/16 con ejemplos concretos para el aula y cómo escribirlas en el PPI y en el informe de cierre.
+- [DEI y PPI en la Provincia de Buenos Aires: qué son y qué informes piden](https://cassiauvalentin-glitch.github.io/recursos-ppi/dei-ppi-provincia-buenos-aires/): Qué es el Dispositivo Educativo de Inclusión (DEI) y qué es la PPI en la Provincia de Buenos Aires según la Res. 1664/17: los 4 ejes, los plazos, la evaluación trimestral y final, y cómo escribir el informe.
+- [Frases para informes pedagógicos y del PPI, por apartado](https://cassiauvalentin-glitch.github.io/recursos-ppi/frases-para-informe-ppi/): Frases para informes pedagógicos de estudiantes con PPI: barreras, configuraciones de apoyo, logros por área, convivencia, autonomía, familia y próximo ciclo. Formales y listas para copiar.
+- [Generador gratis del informe de cierre del PPI](https://cassiauvalentin-glitch.github.io/recursos-ppi/): Armá en 5 minutos el borrador formal del informe de cierre del PPI: elegís barreras, apoyos y logros por área y te lo escribe listo para copiar o bajar en Word. Gratis, sin registrarte.
+- [Modelo de informe del PPI (informe de cierre): qué poner, estructura y ejemplo](https://cassiauvalentin-glitch.github.io/recursos-ppi/informe-de-cierre-ppi/): Cómo escribir el informe de cierre del PPI paso a paso: los 6 apartados, qué pide la Resolución CFE 311/16, un modelo completo y errores comunes. Con generador gratis.
+- [Informe de pase de un alumno con PPI: qué poner y modelo](https://cassiauvalentin-glitch.github.io/recursos-ppi/informe-de-pase-ppi/): Qué va en el informe de pase o de pasaje cuando un estudiante con PPI cambia de nivel, de escuela o de docente: 7 apartados, lo que dice la Res. CFE 311/16 y un modelo para adaptar.
+- [Informe pedagógico final: cómo escribirlo en términos de apoyos](https://cassiauvalentin-glitch.github.io/recursos-ppi/informe-pedagogico-final-apoyos/): Cómo escribir el informe pedagógico final de cierre de año en términos de apoyos: la fórmula barrera, apoyo, logro y continuidad, frases reescritas, un ejemplo completo y una lista de revisión.
+- [Modelo de PPI en PDF: ejemplos por nivel para descargar](https://cassiauvalentin-glitch.github.io/recursos-ppi/modelo-de-ppi-pdf/): Modelos de PPI en PDF para nivel inicial, primaria y secundaria, con un ejemplo completo en cada uno, según el Anexo II de la Res. CFE 311/16. Se bajan gratis y sin registrarte.
+- [Modelo de informe de maestra integradora: estructura, ejemplo y frases](https://cassiauvalentin-glitch.github.io/recursos-ppi/modelo-informe-maestra-integradora/): Modelo de informe de maestra integradora o de apoyo a la inclusión (MAI): estructura en 7 apartados, un ejemplo completo para adaptar, qué cambia en el informe inicial, de avance y final, y frases para copiar.
+- [Modelo de PPI para nivel inicial: estructura, ejemplo y frases](https://cassiauvalentin-glitch.github.io/recursos-ppi/modelo-ppi-nivel-inicial/): Modelo de PPI para el jardín: qué dice la Resolución CFE 311/16 sobre el nivel inicial, los ejes del Anexo II pensados para la sala, un ejemplo completo para adaptar y frases para copiar.
+- [Modelo de PPI para primaria: estructura, ejemplo por áreas y frases](https://cassiauvalentin-glitch.github.io/recursos-ppi/modelo-ppi-primaria/): Modelo de PPI para nivel primario: la estructura en 7 bloques según el Anexo II de la Res. CFE 311/16, un ejemplo completo con cuadro de apoyos por área, cómo se califica y promociona, y frases para copiar.
+- [Modelo de PPI para secundaria: estructura, ejemplo por materias y frases](https://cassiauvalentin-glitch.github.io/recursos-ppi/modelo-ppi-secundaria/): Modelo de PPI para nivel secundario: qué cambia respecto de primaria según la Res. CFE 311/16, un ejemplo completo con cuadro por materia, hoja de síntesis para profesores, título y analítico, y frases para copiar.
+- [Dislexia y PPI: ajustes razonables en el aula y cómo escribirlos](https://cassiauvalentin-glitch.github.io/recursos-ppi/ppi-dislexia-ajustes/): Ajustes razonables para estudiantes con dislexia: lectura de consignas, tiempo adicional, evaluación oral y tecnología. Qué dice la Ley 27.306 y frases para el informe.
+- [TDAH en el aula: estrategias y ajustes para el PPI](https://cassiauvalentin-glitch.github.io/recursos-ppi/ppi-tdah-estrategias/): Estrategias concretas para estudiantes con TDAH en el aula: consignas, pausas, ubicación, evaluación. Cómo registrarlas en el PPI o en las adecuaciones y frases para el informe.
+- [PPI para un estudiante con TEA: apoyos, ajustes y frases](https://cassiauvalentin-glitch.github.io/recursos-ppi/ppi-tea-ejemplo/): Ejemplo de PPI para un estudiante con trastorno del espectro autista (TEA): qué pide el Anexo III de la Res. 311/16, apoyos que funcionan en el aula y frases para el informe.
+- [Qué es el PPI en la escuela y para qué sirve: la Resolución 311/16 y los 21 ejes](https://cassiauvalentin-glitch.github.io/recursos-ppi/que-es-el-ppi-resolucion-311/): Qué es el Proyecto Pedagógico Individual para la Inclusión (PPI), quién lo arma, cada cuánto se revisa, cómo se califica y los 21 ejes del Anexo II de la Res. CFE 311/16 explicados.
+- [Sugerencias para el próximo ciclo: qué dejar escrito al cerrar el PPI](https://cassiauvalentin-glitch.github.io/recursos-ppi/sugerencias-proximo-ciclo-ppi/): Cómo escribir las sugerencias para el próximo ciclo al cerrar el PPI: qué sostener, qué revisar y qué anticipar, con 24 frases formales para adaptar y una lista para marzo de 2027.
+
+## PDF gratis
+
+- https://cassiauvalentin-glitch.github.io/recursos-ppi/assets/pdf/configuraciones-de-apoyo-ejemplos-para-el-ppi.pdf
+- https://cassiauvalentin-glitch.github.io/recursos-ppi/assets/pdf/frases-para-el-informe-del-ppi.pdf
+- https://cassiauvalentin-glitch.github.io/recursos-ppi/assets/pdf/informe-de-cierre-del-ppi-estructura-y-modelo.pdf
+- https://cassiauvalentin-glitch.github.io/recursos-ppi/assets/pdf/informe-de-pase-de-un-alumno-con-ppi.pdf
+- https://cassiauvalentin-glitch.github.io/recursos-ppi/assets/pdf/informe-pedagogico-final-en-terminos-de-apoyos.pdf
+- https://cassiauvalentin-glitch.github.io/recursos-ppi/assets/pdf/modelo-de-informe-de-maestra-integradora.pdf
+- https://cassiauvalentin-glitch.github.io/recursos-ppi/assets/pdf/modelo-de-ppi-para-nivel-inicial.pdf
+- https://cassiauvalentin-glitch.github.io/recursos-ppi/assets/pdf/modelo-de-ppi-para-primaria.pdf
+- https://cassiauvalentin-glitch.github.io/recursos-ppi/assets/pdf/modelo-de-ppi-para-secundaria.pdf
+- https://cassiauvalentin-glitch.github.io/recursos-ppi/assets/pdf/sugerencias-para-el-proximo-ciclo-del-ppi.pdf
