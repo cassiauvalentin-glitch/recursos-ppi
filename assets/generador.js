@@ -231,6 +231,10 @@
   }
 
   document.addEventListener("DOMContentLoaded", function () {
+    // Si la visita llegó desde un anuncio, los enlaces al Kit lo dicen (utm_medium=anuncio). Solo cambia el enlace: no se guarda ni se envía nada.
+    if (/[?&]utm_source=meta(&|$)/.test(location.search)) {
+      Array.prototype.forEach.call(document.querySelectorAll('a[href*="kitppi.impultienda.ar"]'), function (e) { e.href = e.href.replace("utm_medium=organico", "utm_medium=anuncio"); });
+    }
     if (!$("generar")) return;
     $("foco").addEventListener("change", sugerir);
     $("generar").addEventListener("click", function () { semilla = 1; armar(); });
