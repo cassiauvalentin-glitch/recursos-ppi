@@ -193,8 +193,9 @@
   function copiar() {
     var t = $("salida").textContent;
     var ok = function () { $("copiado").textContent = "¡Copiado!"; setTimeout(function () { $("copiado").textContent = ""; }, 2500); };
-    if (navigator.clipboard) navigator.clipboard.writeText(t).then(ok, function () { seleccionar(); });
-    else seleccionar();
+    var manual = function () { seleccionar(); $("copiado").textContent = "Quedó seleccionado: mantené apretado y elegí Copiar."; };
+    if (navigator.clipboard) navigator.clipboard.writeText(t).then(ok, manual);
+    else manual();
   }
   function seleccionar() { var r = document.createRange(); r.selectNodeContents($("salida")); var s = window.getSelection(); s.removeAllRanges(); s.addRange(r); }
 
