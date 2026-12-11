@@ -297,7 +297,7 @@
 
   document.addEventListener("DOMContentLoaded", function () {
     if (/[?&]utm_source=meta(&|$)/.test(location.search)) {
-      Array.prototype.forEach.call(document.querySelectorAll('a[href*="kitppi.impultienda.ar"]'), function (e) { e.href = e.href.replace("utm_medium=organico", "utm_medium=anuncio"); });
+      Array.prototype.forEach.call(document.querySelectorAll('a[href*="kitppi.impultienda.ar"]'), function (e) { e.href = e.href.replace("utm_source=recursos-ppi", "utm_source=meta-generador").replace("utm_medium=organico", "utm_medium=anuncio"); });
     }
     if (!$("generar")) return;
     nivelPrevio = $("nivel").value;
