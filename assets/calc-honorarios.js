@@ -73,7 +73,7 @@
       var d1 = Math.round((1 - r.porHora / r.valorHora) * 100);
       a.push("Con estas horas, cada hora del módulo te rinde " + p(r.porHora) + ": " + d1 + " % menos que el valor hora del nomenclador.");
       if (horas < 20) a.push("Confirmá cuántas horas exige tu obra social: algunas piden 20 por semana.");
-    } else if (modo === "hora" && horas >= 6) {
+    } else if (modo === "hora" && horas >= 8) {
       a.push("Con " + horas.toLocaleString("es-AR") + " horas por semana, preguntá si la obra social te autoriza por hora o por módulo: el monto cambia mucho.");
     } else if (modo === "propio") {
       var d = Math.round((tarifa / r.valorHora - 1) * 100);
