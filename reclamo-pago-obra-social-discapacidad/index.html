@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="es-AR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Reclamo de pago a obra social o centro: modelo gratis (discapacidad)</title>
+<meta name="description" content="¿No te pagan las prestaciones de discapacidad? Poné la factura y la fecha, y te arma el mensaje de reclamo para la obra social o el centro. Gratis y sin registro.">
+<link rel="canonical" href="https://cassiauvalentin-glitch.github.io/recursos-ppi/reclamo-pago-obra-social-discapacidad/">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Reclamo de pago a obra social o centro: modelo gratis (discapacidad)">
+<meta property="og:description" content="¿No te pagan las prestaciones de discapacidad? Poné la factura y la fecha, y te arma el mensaje de reclamo para la obra social o el centro. Gratis y sin registro.">
+<meta property="og:url" content="https://cassiauvalentin-glitch.github.io/recursos-ppi/reclamo-pago-obra-social-discapacidad/">
+<meta property="og:locale" content="es_AR">
+<meta property="og:site_name" content="Recursos PPI">
+<meta property="og:image" content="https://cassiauvalentin-glitch.github.io/recursos-ppi/assets/og/reclamo-pago-obra-social-discapacidad.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#2f6f5e">
+<link rel="icon" href="https://cassiauvalentin-glitch.github.io/recursos-ppi/favicon.ico" sizes="any">
+<link rel="apple-touch-icon" href="https://cassiauvalentin-glitch.github.io/recursos-ppi/apple-touch-icon.png">
+<link rel="stylesheet" href="../assets/estilo.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "¿No te pagan? Armá el reclamo a la obra social o al centro", "url": "https://cassiauvalentin-glitch.github.io/recursos-ppi/reclamo-pago-obra-social-discapacidad/", "applicationCategory": "EducationalApplication", "operatingSystem": "Web", "inLanguage": "es-AR", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "ARS"}, "description": "¿No te pagan las prestaciones de discapacidad? Poné la factura y la fecha, y te arma el mensaje de reclamo para la obra social o el centro. Gratis y sin registro.", "image": "https://cassiauvalentin-glitch.github.io/recursos-ppi/assets/og/reclamo-pago-obra-social-discapacidad.png"}</script>
+</head>
+<body>
+<header class="cab"><div class="in">
+<a class="marca" href="../">Recursos <span>PPI</span></a>
+<nav class="nav"><a href="../generador-de-ppi/">Generador de PPI</a><a href="../modelo-de-ppi-pdf/">Modelos en PDF</a><a href="../#generador-cierre">Informe de cierre</a><a href="../frases-para-informe-ppi/">Frases</a><a href="../cuanto-cobra-una-maestra-integradora/">Honorarios</a><a href="../que-es-el-ppi-resolucion-311/">Qué es el PPI</a></nav>
+</div></header>
+<main>
+<h1>¿No te pagan? Armá el reclamo a la obra social o al centro</h1>
+<p class="fecha">Actualizado: 2026-12-22</p>
+<p class="bajada">Para maestras integradoras, acompañantes y terapeutas con pagos atrasados. Completás los datos y te queda el mensaje listo para mandar, con los días que pasaron.</p>
+
+<form id="calc" class="gen">
+<fieldset>
+<legend>Qué te deben</legend>
+<label>Quién te tiene que pagar <select id="quien"><option value="os">Una obra social o prepaga</option><option value="centro">Un centro o empresa que me contrata</option></select></label>
+<label>Nombre (opcional) <input type="text" id="nombre" maxlength="80" autocomplete="off"></label>
+<div class="fila">
+<label>Importe ($) <input type="text" id="importe" inputmode="decimal" placeholder="Ej.: 176.736,96" autocomplete="off"></label>
+<label>Cuándo la presentaste <input type="date" id="presentada"></label>
+<label>Plazo de pago en días (si lo sabés) <input type="text" id="plazo" inputmode="numeric" placeholder="Ej.: 60" autocomplete="off"></label>
+</div>
+<div class="fila">
+<label>Número de factura (opcional) <input type="text" id="factura" maxlength="30" autocomplete="off"></label>
+<label>Mes trabajado (opcional) <input type="month" id="periodo" placeholder="2026-11"></label>
+<label>Tu nombre (opcional) <input type="text" id="firma" maxlength="80" autocomplete="off"></label>
+</div>
+<label>Qué mensaje necesitás <select id="tono"><option value="1">Primer aviso</option><option value="2">Ya escribí y no me contestan</option></select></label>
+</fieldset>
+</form>
+<div class="caja">
+<p class="res-t">Pasaron desde que la presentaste</p>
+<p class="res-n" id="r-dias" aria-live="polite">—</p>
+<p id="r-estado" class="res-a" aria-live="polite"></p>
+<label for="mensaje"><strong>Tu mensaje</strong></label>
+<textarea id="mensaje" rows="14" readonly style="width:100%;font:inherit;padding:10px;border:1px solid var(--borde);border-radius:10px"></textarea>
+<p><button type="button" class="boton" id="copiar">Copiar el mensaje</button><a class="boton sec" id="correo" href="#" hidden>Abrir en el correo</a><a class="boton wa" id="compartir" href="#" target="_blank" rel="noopener">Pasársela a una colega</a></p>
+</div>
+<p class="nota">No pongas el nombre ni el DNI de la persona que atendés: son datos de salud. Agregalos solo si el canal oficial te los pide. Lo que escribís no se guarda ni se envía a ningún lado.</p>
+
+<h2>Antes de reclamar, mirá estas cuatro cosas</h2>
+<ol>
+<li><strong>Quién te debe.</strong> Si le facturás a un centro, el reclamo va al centro. Si le facturás a la obra social, va a ella.</li>
+<li><strong>Si la factura fue aceptada.</strong> Una factura observada o rechazada no avanza. Acá están <a href="../nomenclador-discapacidad/">los motivos de rechazo que figuran en los instructivos</a>.</li>
+<li><strong>Desde cuándo corre el plazo.</strong> Lo dice el instructivo o el contrato, y cambia en cada caso. Si no lo tenés, pedilo por escrito.</li>
+<li><strong>Si el importe está bien.</strong> Revisá el arancel del mes en el <a href="../nomenclador-discapacidad/">nomenclador actualizado</a>.</li>
+</ol>
+
+<h2>Cómo hacer el reclamo para que sirva</h2>
+<ul>
+<li>Mandalo por un canal que deje constancia: correo, portal o mesa de entradas. Pedí número de trámite.</li>
+<li>Un mensaje por factura. Mezclar varias hace más fácil que contesten a medias.</li>
+<li>Guardá la constancia de presentación, la factura y cada respuesta con su fecha.</li>
+<li>Si te hablan de un débito, pedí el detalle por escrito: qué descontaron y por qué.</li>
+</ul>
+
+<h2>¿Y si siguen sin contestar?</h2>
+<p>Esta página te ayuda con el pedido por escrito, no con la parte legal. Los pasos que siguen dependen de si facturás directo, trabajás para un centro o tenés un contrato. Consultá con una abogada, tu colegio profesional o tu asociación, y llevá las constancias que juntaste.</p>
+
+<div class="cta">
+<strong>Además de cobrar, hay que escribir el PPI y los informes</strong>
+El Kit PPI trae una plantilla editable del PPI según la Res. CFE 311/16, el informe de cierre editable, banco de frases formales y estrategias por área.
+Cuesta AR$&nbsp;8.900, pago único, y tiene garantía de 30&nbsp;días.
+<br><a class="boton" href="https://kitppi.impultienda.ar/?utm_source=recursos-ppi&utm_medium=organico&utm_campaign=reclamo-pago-obra-social-discapacidad">Ver el Kit PPI</a><a class="boton sec" href="../generador-de-ppi/">Probar el generador gratis</a>
+</div>
+</main>
+<footer class="pie"><div class="in">
+Material de apoyo para docentes, maestras de apoyo y equipos de inclusión, basado en la Resolución CFE N.º 311/16 y, en las guías de Buenos Aires, en la Res. 1664/17. No reemplaza la normativa ni los formatos de tu jurisdicción.<br>
+Hecho por <a href="https://kitppi.impultienda.ar/?utm_source=recursos-ppi&utm_medium=organico&utm_campaign=pie">Planifiká</a> · <a href="../generador-de-ppi/">Generador gratis del PPI</a> · <a href="../#generador-cierre">Generador del informe de cierre</a> · <a href="https://kitppi.impultienda.ar/q/nuevo-quiz-nwvi?utm_source=recursos-ppi&amp;utm_medium=organico&amp;utm_campaign=agenda-pie">Agenda 2027 para imprimir (gratis, con tu correo)</a>
+</div></footer>
+<script src="../assets/reclamo.js"></script>
+</body>
+</html>

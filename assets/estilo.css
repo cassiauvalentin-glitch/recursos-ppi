@@ -58,3 +58,4 @@ ul.frases li{margin-bottom:6px}
 .res-a:empty{display:none}
 .gen .fila{align-items:flex-end}
 .gen #campo-tarifa.oculto,.gen #campo-aporta.oculto,.gen #campo-otros.oculto{display:none}
+.gen input[type=date],.gen input[type=month]{display:block;width:100%;min-height:44px;padding:9px;border:1px solid var(--borde);border-radius:10px;font:inherit;background:#fff}
