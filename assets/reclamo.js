@@ -12,7 +12,7 @@
   function pesos(n) { var p = n.toFixed(2).split("."); return "$ " + p[0].replace(/\B(?=(\d{3})+$)/g, ".") + "," + p[1]; }
   // d: {quien: "os"|"centro", nombre, factura, periodo: "AAAA-MM", importe, presentada, plazo, firma, tono: 1|2}
   function armar(d, hoy) {
-    var imp = monto(d.importe), pre = dia(d.presentada), h = dia(hoy), plazo = /^\d{1,3}$/.test(String(d.plazo).trim()) ? +d.plazo : 0, falta = [];
+    var imp = monto(d.importe), pre = dia(d.presentada), h = dia(hoy), pz = /^(\d{1,3})(\s*d[ií]as?(\s+corridos)?)?$/i.exec(String(d.plazo).trim()), plazo = pz ? +pz[1] : 0, falta = [];
     if (!(imp > 0)) falta.push("el importe");
     if (isNaN(pre)) falta.push("la fecha en que la presentaste");
     else if (pre > h) falta.push("una fecha de presentación que no sea futura");
@@ -31,7 +31,7 @@
     else t = hola + "\n\nLes escribo por un pago de prestaciones de discapacidad que todavía no recibí:\n\n" + datos.join("\n") +
       (os ? "\n\n¿Me confirman si está aprobada y la fecha prevista de pago? Si falta algún documento, avísenme cuál y lo envío."
           : "\n\n¿Me confirman la fecha de pago? Si falta algo de mi parte, avísenme y lo envío.");
-    return { dias: dias, atraso: atraso, texto: t + "\n\nGracias." + (d.firma ? "\n" + d.firma : "") };
+    return { dias: dias, atraso: atraso, plazoMal: !!String(d.plazo).trim() && !plazo, texto: t + "\n\nGracias." + (d.firma ? "\n" + d.firma : "") };
   }
   if (typeof module !== "undefined" && module.exports) { module.exports = { armar: armar, monto: monto, pesos: pesos }; return; }
 
@@ -43,7 +43,7 @@
     $("copiar").disabled = !!r.falta; $("correo").hidden = !!r.falta;
     if (r.falta) { $("r-dias").textContent = "—"; $("r-estado").textContent = "Falta " + r.falta.join(" y ") + "."; $("mensaje").value = ""; return; }
     $("r-dias").textContent = r.dias + (r.dias === 1 ? " día" : " días");
-    $("r-estado").textContent = r.atraso === null ? "Si sabés el plazo de pago, ponelo y te digo si ya venció." : r.atraso > 0 ? "El plazo venció hace " + r.atraso + (r.atraso === 1 ? " día." : " días.") : r.atraso === 0 ? "El plazo vence hoy." : "Todavía faltan " + -r.atraso + (r.atraso === -1 ? " día" : " días") + " para que venza el plazo.";
+    $("r-estado").textContent = r.plazoMal ? "En el plazo poné solo el número de días corridos." : r.atraso === null ? "Si sabés el plazo de pago, ponelo y te digo si ya venció." : r.atraso > 0 ? "El plazo venció hace " + r.atraso + (r.atraso === 1 ? " día." : " días.") : r.atraso === 0 ? "El plazo vence hoy." : "Todavía faltan " + -r.atraso + (r.atraso === -1 ? " día" : " días") + " para que venza el plazo.";
     $("mensaje").value = r.texto;
     $("correo").href = "mailto:?subject=" + encodeURIComponent("Pago pendiente" + (d.factura ? ": factura " + d.factura : "")) + "&body=" + encodeURIComponent(r.texto);
   }

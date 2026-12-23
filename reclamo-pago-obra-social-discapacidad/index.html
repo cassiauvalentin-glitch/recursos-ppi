@@ -29,7 +29,7 @@
 </div></header>
 <main>
 <h1>¿No te pagan? Armá el reclamo a la obra social o al centro</h1>
-<p class="fecha">Actualizado: 2026-12-22</p>
+<p class="fecha">Actualizado: 2026-12-23</p>
 <p class="bajada">Para maestras integradoras, acompañantes y terapeutas con pagos atrasados. Completás los datos y te queda el mensaje listo para mandar, con los días que pasaron.</p>
 
 <form id="calc" class="gen">
@@ -40,7 +40,7 @@
 <div class="fila">
 <label>Importe ($) <input type="text" id="importe" inputmode="decimal" placeholder="Ej.: 176.736,96" autocomplete="off"></label>
 <label>Cuándo la presentaste <input type="date" id="presentada"></label>
-<label>Plazo de pago en días (si lo sabés) <input type="text" id="plazo" inputmode="numeric" placeholder="Ej.: 60" autocomplete="off"></label>
+<label>Plazo de pago, en días corridos desde que la presentaste (si lo sabés) <input type="text" id="plazo" inputmode="numeric" placeholder="Ej.: 60" autocomplete="off"></label>
 </div>
 <div class="fila">
 <label>Número de factura (opcional) <input type="text" id="factura" maxlength="30" autocomplete="off"></label>
@@ -54,6 +54,7 @@
 <p class="res-t">Pasaron desde que la presentaste</p>
 <p class="res-n" id="r-dias" aria-live="polite">—</p>
 <p id="r-estado" class="res-a" aria-live="polite"></p>
+<p class="fecha">Si tu plazo es en días hábiles o corre desde otra fecha, dejalo vacío.</p>
 <label for="mensaje"><strong>Tu mensaje</strong></label>
 <textarea id="mensaje" rows="14" readonly style="width:100%;font:inherit;padding:10px;border:1px solid var(--borde);border-radius:10px"></textarea>
 <p><button type="button" class="boton" id="copiar">Copiar el mensaje</button><a class="boton sec" id="correo" href="#" hidden>Abrir en el correo</a><a class="boton wa" id="compartir" href="#" target="_blank" rel="noopener">Pasársela a una colega</a></p>
